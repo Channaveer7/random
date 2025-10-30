@@ -1,0 +1,88 @@
+{
+  "name": "Channaveerappa M",
+  "contact": {
+    "phone": "9606536822",
+    "email": "chanaveer7@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/channaveerappa-malladad-bbb65024a/",
+    "github": "https://github.com/Channaveer7"
+  },
+  "summary": "I’m an Artificial Intelligence and Data Science student with strong skills in Python, JavaScript, and full-stack development using the MERN stack. I have been learning Generative AI and Machine Learning to expand my knowledge and technical expertise. I am passionate about applying my skills to real-world projects.",
+  "education": [
+    {
+      "institution": "Global Academy of Technology, Bengaluru",
+      "degree": "B.E. in Artificial Intelligence and Data Science",
+      "period": "Dec 2022 – Present",
+      "cgpa": "8.73"
+    }
+  ],
+  "experience": [
+    {
+      "organization": "Nava Software Solutions",
+      "title": "Web Developer Intern",
+      "period": "July 2024 – September 2024",
+      "location": "Remote",
+      "details": [
+        "Developed and maintained responsive web pages using HTML, CSS, JavaScript, and React.js for client projects.",
+        "Collaborated with backend developers to integrate RESTful APIs, ensuring efficient data flow between frontend and server.",
+        "Enhanced UI performance and accessibility by optimizing component reusability and load times.",
+        "Worked in an Agile environment, participating in code reviews and weekly sprint meetings to improve product quality."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "CoEdit",
+      "technologies": ["React", "Node.js", "Socket.io", "JDoodle API"],
+      "github": "https://github.com/Channaveer7/CoEdit",
+      "date": "March 2025",
+      "details": [
+        "Developed a real-time collaborative code editor enabling multiple users to write and execute code together by creating or joining rooms with unique session IDs.",
+        "Engineered real-time code editor using Socket.io, enabling instant synchronization for 5+ concurrent users.",
+        "Integrated JDoodle API to support code execution across 5+ programming languages with real-time compilation and output display.",
+        "Established secure room-based architecture with user authentication and session isolation, ensuring privacy and data protection for collaborative coding teams."
+      ]
+    },
+    {
+      "name": "Cold Email Generator",
+      "technologies": ["Python", "LangChain", "LLAMA", "Streamlit"],
+      "github": "https://github.com/Channaveer7/Cold-email-generator",
+      "date": "January 2025",
+      "details": [
+        "Built a web-based tool that helps users create personalized cold emails by generating content based on role, company, and message tone.",
+        "Used LangChain to connect user prompts to the LLAMA language model for generating relevant and human-like email content.",
+        "Designed a simple frontend with Streamlit, allowing users to input details and view real-time generated email suggestions.",
+        "Experimented with prompt templates and parameter adjustments to guide the LLM in producing more context-aware and role-specific content."
+      ]
+    },
+    {
+      "name": "Astral Insights",
+      "technologies": ["React", "NASA API"],
+      "github": "https://github.com/Channaveer7/Astral-Insights",
+      "date": "October 2024",
+      "details": [
+        "Designed a frontend web application that pulls and displays NASA's Astronomy Picture of the Day (APOD) along with related descriptions.",
+        "Used React to create a responsive UI featuring daily space images, titles, and scientific summaries fetched from NASA's open data API.",
+        "Added user-friendly components like a date selector and dynamic content rendering to allow browsing of past astronomy entries."
+      ]
+    }
+  ],
+  "skills": {
+    "languages": ["C++", "JavaScript", "Python", "HTML", "CSS"],
+    "technologies": ["React.js", "Express.js", "Node.js", "MongoDB", "LangChain"],
+    "tools": ["Git", "GitHub"]
+  },
+  "certifications": [
+    {
+      "title": "Introduction to Generative AI",
+      "issuer": "Microsoft"
+    },
+    {
+      "title": "Front End Web Developer",
+      "issuer": "Infosys Springboard"
+    },
+    {
+      "title": "Artificial Intelligence",
+      "issuer": "Infosys Springboard"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8fafc;
+    --bg-accent: #f1f5f9;
+    --text-primary: #111827;
+    --text-secondary: #6b7280;
+    --border-color: #e5e7eb;
+    --nav-bg: rgba(255, 255, 255, 0.95);
+    --primary-color: #2563eb;
+    --card-bg: #ffffff;
+    --card-border: #e5e7eb;
+  }
+  
+  [data-theme="dark"] {
+    --bg-primary: #000000;
+    --bg-secondary: #0a0a0a;
+    --bg-accent: #1a1a1a;
+    --text-primary: #ffffff;
+    --text-secondary: #a3a3a3;
+    --border-color: #262626;
+    --nav-bg: rgba(0, 0, 0, 0.95);
+    --primary-color: #3b82f6;
+    --card-bg: #0a0a0a;
+    --card-border: #262626;
+  }
+
+* {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  margin: 0;
+  padding: 0;
+}
+
+.bg-custom-primary { background-color: var(--bg-primary); }
+.bg-custom-secondary { background-color: var(--bg-secondary); }
+.bg-custom-accent { background-color: var(--bg-accent); }
+.bg-card { background-color: var(--card-bg); }
+
+.text-custom-primary { color: var(--text-primary); }
+.text-custom-secondary { color: var(--text-secondary); }
+.text-primary-color { color: var(--primary-color); }
+
+.border-custom { border-color: var(--border-color); }
+.border-card { border-color: var(--card-border); }
+.border-primary { border-color: var(--primary-color); }
+
+.hover-lift:hover {
+  transform: translateY(-1px);
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
